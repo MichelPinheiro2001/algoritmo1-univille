@@ -1,0 +1,22 @@
+algoritmo "VerificaIdade"
+
+var
+   idade: inteiro
+   maioridadeCivil: inteiro
+   maioridadePenal: inteiro
+
+inicio
+   idade <- 18
+   maioridadeCivil <- 21
+   maioridadePenal <- 18
+
+   escreval("É maior de idade (penal)? ", idade >= maioridadePenal)
+   escreval("A maioridade civil é diferente da penal? ", maioridadeCivil <> maioridadePenal)
+   escreval("A maioridade civil é maior que a penal? ", maioridadeCivil > maioridadePenal)
+   escreval("A maioridade civil é menor que a penal? ", maioridadeCivil < maioridadePenal)
+   escreval("A idade é maior ou igual à maioridade penal? ", idade >= maioridadePenal)
+   escreval("A idade é menor ou igual à maioridade penal? ", idade <= maioridadePenal)
+   escreval("A idade é maior ou igual à maioridade civil? ", idade >= maioridadeCivil)
+   escreval("A idade é menor ou igual à maioridade civil? ", idade <= maioridadeCivil)
+
+fimalgoritmo
